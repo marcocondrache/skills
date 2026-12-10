@@ -11,6 +11,5 @@
 | [`pr`](skills/pr/SKILL.md) | Write commits, titles, and bodies, stack PRs, and open them |
 | [`technical-writing`](skills/technical-writing/SKILL.md) | Write or review docs, RFCs, and READMEs |
 | [`unslop`](skills/unslop/SKILL.md) | Strip AI tells from any writing |
-| [`design-eng`](skills/design-eng/SKILL.md) | Build or review UI motion and interaction details |
 | [`i-have-adhd`](skills/i-have-adhd/SKILL.md) | Shape replies for a reader with ADHD, with the next action first |
 | [`bro`](skills/bro/SKILL.md) | Restate the last reply in plain language |
