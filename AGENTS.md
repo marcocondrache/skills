@@ -15,7 +15,7 @@ This is Marco's personal collection of Claude Code skills, subagents, and hooks 
 - The directory name is the skill's id. Other skills cite it by that id, so a rename means updating every reference. Find them with `rg -n '<old-name>'`.
 - Delegate to another skill by name or path instead of restating its rules.
 - `unslop` rule numbers are stable ids that other skills cite. Removing a rule leaves a gap in the numbering.
-- Test a skill meant to change what an agent does. Give a fresh agent three to five requests that should load it and one or two near-misses that should not. It must load on the first, stay out on the second, and be followed once loaded.
+- Test a skill meant to change what an agent does. When the skill can load on its own, give a fresh agent three to five requests that should load it and one or two near-misses that should not. It must load on the first and stay out on the second. For a skill with `disable-model-invocation: true`, invoke it by name instead. Either way, check that the agent follows it once loaded.
 - Keep only prose that changes a decision. When in doubt, delete.
 - Write every prose file per the `unslop` skill. No em dashes, sentence case headings, no mid-sentence colons, no filler.
 

@@ -1,6 +1,6 @@
 ---
 name: unslop
-description: Cut AI tells from any writing. Must always apply.
+description: "Use to cut AI tells from a draft, as in /unslop, 'unslop this', or 'remove the AI tells'."
 disable-model-invocation: true
 ---
 

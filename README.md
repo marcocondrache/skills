@@ -12,7 +12,6 @@ The repo is personal. It follows how I work and makes no promise of stability to
 
 - [pstack](https://github.com/cursor/plugins) by Lauren Tan is where this repo started. `how`, `why`, `no-comments`, `technical-writing`, `unslop`, `bro`, and the Comment Sicko subagent came from it. `how` and `why` are much shorter now, and the rest are close to the original.
 - [mattpocock/skills](https://github.com/mattpocock/skills) is the base for `retro`.
-- [emilkowalski/skills](https://github.com/emilkowalski/skills) is the base for `design-eng`.
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) is the base for `i-have-adhd`.
 - Anthropic's article [Steering Claude Code](https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more) is the base for `steering`.
 - [Diátaxis](https://diataxis.fr), the [Google developer documentation style guide](https://developers.google.com/style), [ASD-STE100 Simplified Technical English](https://www.asd-ste100.org), and John Kohl's *The Global English Style Guide* are the four layers of `technical-writing`.
@@ -21,4 +20,4 @@ The repo is personal. It follows how I work and makes no promise of stability to
 
 ## ✦ License
 
-MIT, see [LICENSE](LICENSE). `design-eng` and `i-have-adhd` keep their original MIT licenses in their own directories.
+MIT, see [LICENSE](LICENSE). `i-have-adhd` keeps its original MIT license in its own directory.
