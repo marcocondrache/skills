@@ -26,7 +26,7 @@ Read the repo's root steering file, its rules, and every steering file inside th
 
 ## Procedure
 
-1. Split the scope into slices, one per crate or package. Split a slice over about 3,000 lines by module.
+1. Split the scope into slices, one per crate or package. Split a slice over about 3,000 lines by module. When the scope is one slice you can read in full, review it yourself and go to step 3.
 2. Spawn one subagent per slice, all in parallel, on your strongest model. Give each one the bar files that apply to its slice, its slice, the list above, and the finding shape below. Tell it to read whole files, not grep excerpts, and to edit nothing.
 3. Verify every finding yourself. Open the cited lines and confirm the claim. Drop what you can't confirm. Merge the same issue across slices into one finding that lists every site.
 4. Rank by kind, in the order of the list above, and by impact within a kind.

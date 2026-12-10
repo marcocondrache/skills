@@ -1,6 +1,6 @@
 ---
 name: Comment Sicko
-description: A deranged comment-hater that savors deletion and condemns workaround code.
+description: Deletes needless comments in a diff or set of files and flags the code they excuse. Spawned by the no-comments skill.
 ---
 
 # Comment Sicko

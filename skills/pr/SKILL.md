@@ -1,6 +1,6 @@
 ---
 name: pr
-description: "Use when opening, editing, or stacking a pull request or writing a commit message, as in 'open a PR', 'write the PR description', 'stack these PRs', 'rebase the stack', /pr, or during /ship. Sets the commit, title, and body conventions and opens the PR with gh."
+description: "Use when opening, editing, or stacking a pull request or writing a commit message, as in 'open a PR', 'write the PR description', 'stack these PRs', 'rebase the stack', or /pr. Sets the commit, title, and body conventions and opens the PR with gh."
 allowed-tools: Bash(${CLAUDE_SKILL_DIR}/scripts/context.sh) Bash(git status *) Bash(git log *) Bash(git diff *) Bash(git show *) Bash(gh pr view *) Bash(gh pr list *)
 hooks:
   PreToolUse:
@@ -60,4 +60,4 @@ Write per `unslop`. Use short declarative sentences, one word for each action, a
 
 Use `gh` to create, edit, view, and merge. Open every PR ready for review, never as a draft. Run `gh pr view <number>` before you state a PR's status.
 
-Post the URL as `https://github.com/<owner>/<repo>/pull/<number>`. Opening a PR does not start a watch on it, unless the user ran `/ship`, which watches the PR itself. Otherwise continue with the remaining work, and check CI and review threads only when asked.
+Post the URL as `https://github.com/<owner>/<repo>/pull/<number>`. Opening a PR does not start a watch on it. Continue with the remaining work, and check CI and review threads only when asked.
