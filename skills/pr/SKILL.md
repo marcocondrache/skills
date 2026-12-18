@@ -52,6 +52,6 @@ Write per `unslop`. Use short declarative sentences, one word for each action, a
 
 ## Opening
 
-Open every PR ready for review, never as a draft. Read the PR again before you state its status.
+Open the PR ready for review unless the user asks for a draft. Leave a draft as a draft until the user says it is ready. Read the PR again before you state its status.
 
 Post the URL as `https://github.com/<owner>/<repo>/pull/<number>`. Opening a PR does not start a watch on it. Continue with the remaining work, and check CI and review threads only when asked.
