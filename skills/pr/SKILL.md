@@ -2,20 +2,6 @@
 name: pr
 description: "Use when opening, editing, or stacking a pull request or writing a commit message, as in 'open a PR', 'write the PR description', 'stack these PRs', 'rebase the stack', or /pr. Sets the commit, title, and body conventions and opens the PR."
 allowed-tools: Bash(${CLAUDE_SKILL_DIR}/scripts/context.sh) Bash(git status *) Bash(git log *) Bash(git diff *) Bash(git show *) Bash(gh pr view *) Bash(gh pr list *) mcp__t3-code__pull_request_read mcp__t3-code__pull_request_list
-hooks:
-  PreToolUse:
-    - matcher: Bash
-      hooks:
-        - type: command
-          if: Bash(gh pr create *)
-          command: perl "${CLAUDE_PLUGIN_ROOT}/skills/pr/scripts/check-pr.pl"
-        - type: command
-          if: Bash(gh pr edit *)
-          command: perl "${CLAUDE_PLUGIN_ROOT}/skills/pr/scripts/check-pr.pl"
-    - matcher: "^mcp__.+__(pull_request_(create|update)|(create|update)_pull_request)$"
-      hooks:
-        - type: command
-          command: perl "${CLAUDE_PLUGIN_ROOT}/skills/pr/scripts/check-pr.pl"
 ---
 
 # PR
@@ -52,8 +38,6 @@ Use `type(scope): subject`. The squash commit takes this title, and a changelog 
 - Subject uses the imperative and has no trailing period.
 - Name the behavior that changes, or the real symbol that carries it. `fix(server): log the request path instead of the full URI`, not `fix(server): fix logging issue`.
 
-While this skill is loaded, a hook blocks a PR create or edit when the title breaks these rules, and blocks creating a draft. It covers `gh` and the host's tools. Fix the call and run it again.
-
 ## Body
 
 Write the body as plain prose, the way you would explain the change to a colleague. The squash commit body is the PR body.
@@ -68,6 +52,6 @@ Write per `unslop`. Use short declarative sentences, one word for each action, a
 
 ## Opening
 
-Open every PR ready for review, never as a draft. Read the PR again before you state its status.
+Open the PR ready for review unless the user asks for a draft. Leave a draft as a draft until the user says it is ready. Read the PR again before you state its status.
 
 Post the URL as `https://github.com/<owner>/<repo>/pull/<number>`. Opening a PR does not start a watch on it. Continue with the remaining work, and check CI and review threads only when asked.

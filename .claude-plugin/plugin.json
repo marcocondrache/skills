@@ -1,6 +1,6 @@
 {
   "name": "marco",
-  "version": "0.15.1",
+  "version": "0.15.2",
   "description": "Skills and a subagent for understanding code, reviewing, writing, and tuning an agent's setup.",
   "author": {
     "name": "Marco Condrache",
